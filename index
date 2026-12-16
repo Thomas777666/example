@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Важное сообщение</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #0e0e10;
+      color: #ffffff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      height: 100dvh;
+      width: 100vw;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      overflow: hidden;
+      padding: 16px;
+      text-align: center;
+    }
+
+    .spacer {
+      height: 12px;
+    }
+
+    .main-text {
+      font-size: clamp(3.5rem, 16vw, 7rem);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      line-height: 1.05;
+      text-transform: uppercase;
+      user-select: none;
+    }
+
+    .tiny-text {
+      font-size: 6px;
+      color: #55555a;
+      letter-spacing: 0.05em;
+      margin-bottom: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="spacer"></div>
+  <div class="main-text">ТЫ ЛОХ</div>
+  <div class="tiny-text">ты затролен</div>
+</body>
+</html>
